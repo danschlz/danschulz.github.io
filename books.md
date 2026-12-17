@@ -4,12 +4,16 @@ title: Bookshelf
 permalink: /books/
 ---
 
-I wasn't a big reader when I was young and didn't fall in love with books until my early 20s. I started with Taleb, _Sapiens_, _The Blank Slate_, _Predictably Irrational_, and generally orbited what some now call the Silicon Valley canon. The more I read, the more I wandered outside that circle, and I found myself reading Houellebecq's _Submission_ in the waiting room of a dental office in San Francisco. I can't say for sure that's the book that did it for me, but for whatever reason that memory marks when reading changed from something I did to improve myself into something I do to understand myself and the world.
+I didn't read that many books growing up, mostly econ blogs after my dad introduced me to Marginal Revolution in high school. That got me into Bryan Caplan, Taleb, _Freakonomics_, _The Armchair Economist_, etc.
 
-I can never quite tell whether a book will stick with me until some time has passed. The best ones sneak up on me, and one day I notice how much real estate they have in my head. Here's some of what I think about when I think about my favorites:
+After college I listened to a podcast with Naval Ravikant and decided I should read more, with some vague sense that it was a way to "level up." I don't pick up long term habits very often but this one stuck, and pretty soon I was spending most of my free time reading.
 
-Homer, _The Iliad_
-- I enjoyed _The Iliad_ on a first read but didn't fully appreciate it. When Christopher Nolan's Odyssey came out in theaters, I decided to give it another go. To make sure I really got it, I listened to Elizabeth Vandiver's Great Courses lecture series alongside it, which helped me understand what Homer meant to the Greek people and the alien morality they lived by. I fell in love. Honor, glory, force, the absence of modern good vs. evil, Achilles weeping with Priam - I hope to read Homer over and over again throughout my life.
+My tastes changed gradually and at some point I found myself reading Houellebecq's _Submission_ in the waiting room of a dental office in SF. I'm not sure why I remember this moment so well, but I think of it as the point when I became less interested in reading to better myself and more interested in reading to understand myself and the world. (I still love the eocn books though.)
+
+Some favorites:
+
+Homer, _The Iliad_; _The Odyssey_
+- I read The Iliad years ago but didn't fully appreciate it. When the Odyssey movie came out I decided to give Homer another chance. This time I picked up Elizabeth Vandiver's Great Courses lecture series and listened along as I read. 
 
 Herodotus, _The Histories_
 - It's astonishing to me that this book exists. Herodotus is at the top of my list of dead people I'd want to take out to dinner. He traveled widely in the ancient world with relentless curiosity, and while _The Histories_ is considered the first work of history, much of what he appears to be doing is recording gossip. I loved the Egyptian and Scythian ethnographies, and his digressions are every bit as good as his account of the Persian Wars. The notes and commentary in the Landmark Edition were essential, and Vandiver again has superb lectures.
