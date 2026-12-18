@@ -13,7 +13,9 @@ My tastes changed gradually and at some point I found myself reading Houellebecq
 Some favorites:
 
 Homer, _The Iliad_; _The Odyssey_
-- I read The Iliad years ago but didn't fully appreciate it. When the Odyssey movie came out I decided to give Homer another chance. This time I picked up Elizabeth Vandiver's Great Courses lecture series and listened along as I read. 
+- The Iliad didn't do much for me the first time I read it. When I saw Nolan's _Odyssey_ I read a bunch of commentary about how he'd ruined it by smuggling in modern morality. I got curious about the story everyone wanted him to tell.
+  
+  So I read Homer again, this time listening to Elizabeth Vandiver's lecture series as I read and got obsessed with the Greeks for months. Like the tragedians, these books are weird and foreign but also just plain good. I still think about them all the time and suspect the obsession will stick.
 
 Herodotus, _The Histories_
 - It's astonishing to me that this book exists. Herodotus is at the top of my list of dead people I'd want to take out to dinner. He traveled widely in the ancient world with relentless curiosity, and while _The Histories_ is considered the first work of history, much of what he appears to be doing is recording gossip. I loved the Egyptian and Scythian ethnographies, and his digressions are every bit as good as his account of the Persian Wars. The notes and commentary in the Landmark Edition were essential, and Vandiver again has superb lectures.
