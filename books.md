@@ -6,11 +6,9 @@ permalink: /books/
 
 I didn't read that many books growing up, mostly econ blogs after my dad introduced me to Marginal Revolution in high school. That got me into Bryan Caplan, Taleb, _Freakonomics_, _The Armchair Economist_, etc.
 
-After college I listened to a podcast with Naval Ravikant and decided I should read more, with some vague sense that it was a way to "level up." I don't pick up long term habits very often but this one stuck. I wish I'd started earlier.
+After college I listened to a podcast with Naval Ravikant and decided I should read more, with some vague sense that it was a way to "level up." At some point though I started reading less to better myself and more to understand myself and the world. For some reason I date this to a memory reading Houllebecq's _Submission_ in the waiting room of a dental office in SF
 
-My tastes changed over time and I remember well reading Houellebecq's _Submission_ in the waiting room of a dental office in SF. I'm not sure why, but I think of that as the point when I started reading less to better myself and more to understand myself and the world. (I still love the econ books though.)
-
-Some favorites:
+The books I'm interested in still change all the time, but here are a few all time favorites.
 
 Homer, _The Iliad_; _The Odyssey_
 - The Iliad didn't do much for me the first time I read it. After seeing Nolan's _Odyssey_, I read a bunch of commentary about how he'd ruined it by smuggling in modern morality, which got me curious about the story everyone wanted him to tell.
@@ -18,7 +16,7 @@ Homer, _The Iliad_; _The Odyssey_
   So I went back to Homer, this time listening to Elizabeth Vandiver's lectures as I read and got obsessed with the Greeks. Like the tragedies, these books are weird and foreign but also just plain good. 
 
 Herodotus, _The Histories_
-- Part history, part travelogue, a lot of gossip. A few resources helped make the oldest history book one the best reading experiences of my life: The Landmark Edition with notes and commentary, Elizabeth Vandiver's lectures, and Dan Carlin's King of Kings series.
+- Part history, part travelogue, part ancient gossip. A few resources helped make this one the best reading experiences of my life: The Landmark Edition with notes and commentary, Elizabeth Vandiver's lectures, and Dan Carlin's King of Kings series.
 
 Bolaño, _2666_ and _The Savage Detectives_
 - The middle part of The Savage Detectives is a series of interviews with people who crossed paths with the protagonists. It made me think about reputation, how to most people you're just a handful of interactions and a few secondhand stories.
