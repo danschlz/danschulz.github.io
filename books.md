@@ -6,7 +6,7 @@ permalink: /books/
 
 I didn't read that many books growing up, mostly econ blogs after my dad introduced me to Marginal Revolution in high school. That got me into Bryan Caplan, Taleb, _Freakonomics_, _The Armchair Economist_, etc.
 
-After college I listened to a podcast with Naval Ravikant and decided I should read more, with some vague sense that it was a way to "level up." I don't pick up long term habits very often but this one stuck, and I wish I'd started earlier.
+After college I listened to a podcast with Naval Ravikant and decided I should read more, with some vague sense that it was a way to "level up." I don't pick up long term habits very often but this one stuck. I wish I'd started earlier.
 
 My tastes changed over time and I remember well reading Houellebecq's _Submission_ in the waiting room of a dental office in SF. I'm not sure why, but I think of that as the point when I started reading less to better myself and more to understand myself and the world. (I still love the econ books though.)
 
