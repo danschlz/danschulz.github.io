@@ -6,44 +6,44 @@ permalink: /books/
 
 I didn't read that many books growing up, mostly econ blogs after my dad introduced me to Marginal Revolution in high school. That got me into Bryan Caplan, Taleb, _Freakonomics_, _The Armchair Economist_, etc.
 
-After college I listened to a podcast with Naval Ravikant and decided I should read more, with some vague sense that it was a way to "level up." I don't pick up long term habits very often but this one stuck, and pretty soon I was spending most of my free time reading.
+After college I listened to a podcast with Naval Ravikant and decided I should read more, with some vague sense that it was a way to "level up." I don't pick up long term habits very often but this one stuck, and I wish I'd started earlier.
 
-My tastes changed gradually and at some point I found myself reading Houellebecq's _Submission_ in the waiting room of a dental office in SF. I'm not sure why I remember this moment so well, but I think of it as the point when I became less interested in reading to better myself and more interested in reading to understand myself and the world. (I still love the eocn books though.)
+My tastes changed over time and I remember well reading Houellebecq's _Submission_ in the waiting room of a dental office in SF. I'm not sure why, but I think of that as the point when I started reading less to better myself and more to understand myself and the world. (I still love the econ books though.)
 
 Some favorites:
 
 Homer, _The Iliad_; _The Odyssey_
-- The Iliad didn't do much for me the first time I read it. When I saw Nolan's _Odyssey_ I read a bunch of commentary about how he'd ruined it by smuggling in modern morality. I got curious about the story everyone wanted him to tell.
+- The Iliad didn't do much for me the first time I read it. After seeing Nolan's _Odyssey_, I read a bunch of commentary about how he'd ruined it by smuggling in modern morality, which got me curious about the story everyone wanted him to tell.
   
-  So I read Homer again, this time listening to Elizabeth Vandiver's lecture series as I read and got obsessed with the Greeks for months. Like the tragedians, these books are weird and foreign but also just plain good. I still think about them all the time and suspect the obsession will stick.
+  So I went back to Homer, this time listening to Elizabeth Vandiver's lectures as I read and got obsessed with the Greeks. Like the tragedies, these books are weird and foreign but also just plain good. 
 
 Herodotus, _The Histories_
-- It's astonishing to me that this book exists. Herodotus is at the top of my list of dead people I'd want to take out to dinner. He traveled widely in the ancient world with relentless curiosity, and while _The Histories_ is considered the first work of history, much of what he appears to be doing is recording gossip. I loved the Egyptian and Scythian ethnographies, and his digressions are every bit as good as his account of the Persian Wars. The notes and commentary in the Landmark Edition were essential, and Vandiver again has superb lectures.
+- Part history, part travelogue, a lot of gossip. A few resources helped make the oldest history book one the best reading experiences of my life: The Landmark Edition with notes and commentary, Elizabeth Vandiver's lectures, and Dan Carlin's King of Kings series.
 
 Bolaño, _2666_ and _The Savage Detectives_
-- The middle part of _The Savage Detectives_ is a series of interviews with people who crossed paths with the protagonists. It made me reflect on what it means to view your life through the lens of other people. You can be a hero in someone's life, a vague memory they think about every few years, or a monster who's inflicted deep pain. Which of these are you - all three or none at all?
-- I felt an ambient background anxiety in _2666_ that gave me the same feeling as watching a David Lynch film.
+- The middle part of The Savage Detectives is a series of interviews with people who crossed paths with the protagonists. It made me think about reputation, how to most people you're just a handful of interactions and a few secondhand stories.
+- _2666_ gave me the same sense of ambient dread I get watching a David Lynch film. Something felt wrong, and I couldn't get enough.
 
 Proust, _In Search of Lost Time_
-- No other book so closely captures what it's like to be alive. Compulsively readable prose on status, social hierarchy, jealousy, deception, memory, and art as the answer to it all.
+- Some people say it's a slog but I found it addicting (same with Knausgaard). 
 
 Díaz del Castillo, _The Conquest of New Spain_
 - Taught me the value of going straight to the source in matters of history. Surprisingly balanced and sympathetic firsthand account of Europe's clash with the New World. 
 
 Nietzsche, _Twilight of the Idols_
-- One of the first primary works of philosophy I read. I devoured it over Christmas at my parents' house by the fireplace. I haven't revisited it since, but remember underlining nearly every page.
+- One of the first primary works of philosophy I read. I read it over Christmas at my parents' house by the fireplace. I haven't revisited it since, but remember underlining nearly every page.
 
 Borges, _Ficciones_ and _The Aleph_
-- When I was young I loved the 90s obsession with "what's even real": The Matrix, Fight Club, The Truman Show, etc. At some point though the novelty wore off. Borges scratches the same itch, but his questions have a depth that gives them an infinite shelf life. 
+- When I was young I loved the 90s obsession with "what's even real": The Matrix, Fight Club, The Truman Show, etc. At some point though the novelty wore off. Borges scratches the same itch, but his questions feel deeper with a longer (infinite?) shelf life.
 
 Zweig, _The World of Yesterday_
-- There's a chance we are living through the most consequential century in history, and I like to imagine our descendants reading with fascination about what it was like to be there for it. Most books about upheaval take a macro approach, but I find individual accounts more interesting. Zweig lived through both world wars and saw the world of his youth annihilated.
+- There's a chance we're living through the most consequential century in history, and I like to imagine our descendants reading with fascination about what it was like to be here for it. I find individual accounts of these periods more interesting than the broad histories. Zweig lived to see the world of his youth annihilated, and he wrote the book I hope someone is writing today.
 
 Hofstadter, _Gödel, Escher, Bach_
-- I read this when I had some time off between jobs and remember falling asleep at night thinking about the puzzles and paradoxes it poses. A reminder that logic and abstractions can be every bit as beautiful as poetry.
+- I read this when I had some time off between jobs and remember falling asleep at night thinking about its puzzles and paradoxes. A reminder that logic and abstractions can be every bit as beautiful as poetry.
 
 Ferrante, _Neapolitan Novels_
-- Lila is my favorite character in all of literature. The HBO adaptation is surprisingly good.
+- Lila is my favorite character in all of literature. Highly recommend the HBO adaptation.
 
 Beyond the highlights, here's a list of many of the books I've read in recent years. I love stumbling on [other people's reading lists](#otherlists) and link to some favorites at the bottom. I also keep a log on [Goodreads](https://www.goodreads.com/user/show/61944802-dan-schulz).
 
